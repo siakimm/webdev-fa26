@@ -1245,13 +1245,8 @@
         target.drawImage(
           image,
           (iw - sw) / 2,
-          (ih - sh) / 2,
-          sw,
-          sh,
-          x,
-          y,
-          w,
-          h,
+          (ih - sh) / 2, 
+          sw, sh, x, y, w,h,
         );
       }
       const filteredPhotos = new WeakMap();
@@ -1269,10 +1264,7 @@
         cover(image, 0, 0, frame.width, frame.height, photoContext);
         if (filter !== "none") {
           const pixels = photoContext.getImageData(
-            0,
-            0,
-            frame.width,
-            frame.height,
+            0, 0, frame.width, frame.height,
           );
           const data = pixels.data;
           for (let i = 0; i < data.length; i += 4) {
@@ -1312,10 +1304,7 @@
           if (photos[i]) {
             ctx.drawImage(
               filteredPhoto(photos[i], $("filter").value),
-              30,
-              y,
-              540,
-              320,
+              30, y, 540, 320
             );
           } else {
             ctx.fillStyle = "#a8a293";
@@ -1348,8 +1337,7 @@
               year: "numeric",
             })
             .toUpperCase(),
-          300,
-          1600,
+          300, 1600,
         );
         ctx.font = "14px Arial";
         ctx.fillText("LITTLE MOMENTS", 300, 1665);
