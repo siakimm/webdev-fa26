@@ -37,31 +37,6 @@ Both screens are part of one HTML page and switch using JavaScript.
 - HTML Canvas for the photo strip
 - PNG download using `canvas.toBlob()`
 
-## Design Process
-
-I originally had the camera and customization options on the same screen. I separated them so users take their photos first and then decorate their strip.
-
-I also removed extra text and boxes, made the photo strip larger, and moved the customization options beside it to reduce empty space.
-
-## Code Explanation
-
-The countdown uses a loop to show 3, 2, and 1, with a one-second pause between each number. It runs before each of the four photos.
-
-The photos are stored in an array. The `render()` function draws them onto a canvas with the selected frame color, decorations, filter, and caption. The canvas updates whenever the user changes a setting and is saved as a PNG when they click Download.
-
-## Challenges
-
-One issue was that the Snoopy image did not load when its separate image file was missing. The image is now embedded in the HTML so it can display without a separate assets folder.
-
-Another challenge was organizing the layout so the photo strip and customization options were close together without making the screen feel crowded.
-
-## Images
-
-- The Snoopy illustration is embedded in the HTML.
-- Uploaded and captured photos are cropped to fit the strip without stretching.
-- The finished photo strip downloads as a 600 × 1720 pixel PNG.
-- Photos stay in the browser and are cleared when the page is refreshed.
-
 ## Next Steps
 
 - Add movable stickers
