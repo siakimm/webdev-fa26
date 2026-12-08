@@ -72,4 +72,4 @@ Another challenge was organizing the layout so the photo strip and customization
 - Make a feedback area for improvment (maybe)
 
 ## Live Website
-Live Website (https://siakimm.github.io/sia-final/)
+Add soon
